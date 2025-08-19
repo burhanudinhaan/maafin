@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maaf Mini Interaktif</title>
+<style>
+    body {
+        font-family: 'Comic Sans MS', cursive, sans-serif;
+        background: linear-gradient(to right, #ff9a9e, #fad0c4);
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+        flex-direction: column;
+        text-align: center;
+    }
+    h1 {
+        color: #fff;
+        text-shadow: 2px 2px #ff6f91;
+        margin-bottom: 20px;
+    }
+    button {
+        background-color: #ff6f91;
+        border: none;
+        padding: 15px 30px;
+        margin-top: 20px;
+        color: #fff;
+        font-size: 18px;
+        border-radius: 10px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    button:hover {
+        background-color: #ff4971;
+        transform: scale(1.1);
+    }
+    #message {
+        margin-top: 30px;
+        font-size: 22px;
+        color: #fff;
+        min-height: 60px;
+        transition: 0.5s;
+    }
+</style>
+</head>
+<body>
+
+<h1>Maaf Ya 😢</h1>
+<button onclick="saySorry()">Klik untuk Pesan</button>
+<div id="message"></div>
+
+<script>
+const messages = [
+    "Maaf ya kalau aku salah 😔",
+    "Jangan marah dong 😅",
+    "Senyum dikit dong 😊",
+    "Aku janji bakal lebih baik 💖",
+    "Jangan BT ya 😢",
+    "Nanti cepet tua kalau sering bete 😆",
+    "Aku sayang kamu 💕",
+    "Tolong maafin aku ya 🙏",
+    "Aku nggak mau kamu sedih 😔",
+    "Hati-hati, jangan nangis ya 😢",
+    "Kalau bisa ketawa bareng, aku seneng banget 😄",
+    "Maaf kalau aku kadang bandel 😅"
+];
+
+function saySorry() {
+    const message = document.getElementById('message');
+    // Ambil pesan random
+    const randomIndex = Math.floor(Math.random() * messages.length);
+    message.innerHTML = messages[randomIndex];
+}
+</script>
+
+</body>
+</html>
